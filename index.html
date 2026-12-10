@@ -4,21 +4,26 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- Google Tag Manager / Google Tag -->
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KBFPMRTX"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
-    
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-KBFPMRTX');</script>
+    <!-- End Google Tag Manager -->
+
     <title>Sandeep Singh | Frontend Developer</title>
     <meta
       name="description"
       content="Portfolio of Sandeep Singh, a Frontend-focused MERN developer specializing in React.js, Tailwind CSS, and real-time systems."
     />
     <meta name="author" content="Sandeep Singh" />
+    <meta name="theme-color" content="#0b0d10" />
     <link rel="canonical" href="https://www.thesandeepsingh.com/" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c6e15b'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='%230b0d10'%3ESS%3C/text%3E%3C/svg%3E"
+    />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
@@ -38,10 +43,7 @@
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@sandeep8172" />
-    <meta
-      name="twitter:title"
-      content="Sandeep Singh | Frontend Developer"
-    />
+    <meta name="twitter:title" content="Sandeep Singh | Frontend Developer" />
     <meta
       name="twitter:description"
       content="Frontend-focused MERN developer passionate about building modern, scalable web applications."
@@ -71,492 +73,524 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
   </head>
 
   <body>
-    <!-- header section starts -->
-    <header class="header">
-      <button class="menu material-icons" aria-label="Toggle Menu">menu</button>
-      <nav class="navbar">
-        <a href="#">home</a>
-        <a href="#resume">resume</a>
-        <a href="#project">projects</a>
-        <a href="#about">about</a>
-        <a href="#contact">contact</a>
-      </nav>
-    </header>
-    <!-- header section ends -->
-    <!-- home section starts -->
-    <section class="home" id="home">
-      <h1 class="hero-text">
-        Hello, I'm <br />
-        <span>Sandeep Singh</span>
-      </h1>
-      <p>WEB DEVELOPER</p>
-    </section>
-    <!-- home section ends -->
-    <section class="portfolio">
-      <p>
-        Welcome to my portfolio! <br />
-        <span
-          >Frontend-focused MERN developer passionate about building modern,
-          scalable, and high-performance web applications. Experienced in
-          React.js, Tailwind CSS, Zustand, TanStack Query, and modern frontend
-          ecosystems, with a strong focus on responsive UI design, real-time
-          systems, and seamless user experiences.</span
-        >
-      </p>
-    </section>
-    <!-- resume section starts -->
-    <section class="resume" id="resume">
-      <h2 class="heading">my <span>resume</span></h2>
-      <div class="col-container">
-        <div class="col">
-          <h2>education</h2>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KBFPMRTX"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
 
-          <div class="box">
-            <span
-              ><i class="material-icons"> calendar_today </i> expected
-              2027</span
-            >
-            <h3>Master of Computer Applications</h3>
-            <p></p>
-            <p class="university">Sikkim Manipal University</p>
-          </div>
-          <div class="box">
-            <span
-              ><i class="material-icons"> calendar_today </i> 2015 - 2018</span
-            >
-            <h3>Bachelor of Science</h3>
-            <p></p>
-            <p class="university">rohilkhand university, bareilly</p>
-          </div>
-        </div>
+    <!-- Icon sprite -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></symbol>
+      <symbol id="i-expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7l10-5Z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></symbol>
+      <symbol id="i-server" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/></symbol>
+      <symbol id="i-tool" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0 5 5L22 13.6 13.6 22l-2.3-2.3a4 4 0 0 0-5-5L4 12.4 12.4 4l2.3 2.3Z"/></symbol>
+    </svg>
 
-        <div class="col">
-          <h2>experience</h2>
-          <div class="box">
-            <span
-              ><i class="material-icons"> calendar_today </i> april 2023 -
-              present</span
-            >
-            <h3>front-end React Developer</h3>
-            <p class="university">
-              Pace Stock Brocking Services Privet Limited
-            </p>
-            <p>
-              JavaScript, React.js, Next.js, Node.js, Express.js, MongoDB,
-              Tailwind CSS, shadcn/ui, Zustand, TanStack Query, Redux Toolkit,
-              Framer Motion, WebSockets, JWT Authentication, REST APIs,
-              Responsive UI Design, Real-time Applications, Dashboard
-              Development, Git, VS Code.
-              <br />
-            </p>
-          </div>
-          <div class="box">
-            <span
-              ><i class="material-icons"> calendar_today </i> august 2022 -
-              april 2023</span
-            >
-            <h3>front-end developer Intern</h3>
-            <p class="university">digikull</p>
-            <p>
-              HTML, CSS, JavaScript, ReactJs, Redux, Tailwind css, Github.<br />
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- resume section ends -->
-    <!-- project section starts -->
-    <section class="project" id="project">
-      <h2 class="heading">featured <span>projects</span></h2>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-      <div class="box-container">
-        <div class="box">
-          <div class="description">
-            <h3>E-Commerce Shopping Platform</h3>
-            <br />
+    <!-- Header -->
+    <header class="header" id="header">
+      <div class="container header__inner">
+        <a href="#home" class="logo" aria-label="Sandeep Singh — home">
+          <span class="logo__mark">SS</span>
+          <span class="logo__name">Sandeep Singh</span>
+        </a>
 
-            <h3>
-              Technologies -
-              <span>
-                React, Tailwind CSS, shadcn/ui, Zustand, TanStack Query, Framer
-                Motion
-              </span>
-            </h3>
-            <br />
-
-            <h3>
-              description -
-              <span>
-                Developed a modern e-commerce platform with separate
-                <span style="color: lightgreen"
-                  >Admin and User interfaces.</span
-                >
-                <br />
-
-                The admin dashboard includes revenue analytics, authentication
-                controls, report downloads, product management, and chart
-                visualizations.
-                <br />
-
-                The user interface features responsive product cards, category
-                filtering, search functionality, discount coupon support,
-                delivery/pickup workflows, and smooth animations using Framer
-                Motion.
-              </span>
-            </h3>
-            <br />
-            <h4>Screenshots</h4>
-            <div class="project-gallery">
-              <img
-                src="./assets/projects/ecom-1.png"
-                loading="lazy"
-                alt="E-Commerce Screenshot 1"
-                onclick="openLightbox(0, 'ecom')"
-              />
-              <img
-                src="./assets/projects/ecom-2.png"
-                loading="lazy"
-                alt="E-Commerce Screenshot 2"
-                onclick="openLightbox(1, 'ecom')"
-              />
-              <img
-                src="./assets/projects/ecom-3.png"
-                loading="lazy"
-                alt="E-Commerce Screenshot 3"
-                onclick="openLightbox(2, 'ecom')"
-              />
-              <img
-                src="./assets/projects/ecom-4.png"
-                loading="lazy"
-                alt="E-Commerce Screenshot 4"
-                onclick="openLightbox(3, 'ecom')"
-              />
-              <img
-                src="./assets/projects/ecom-5.png"
-                loading="lazy"
-                alt="E-Commerce Screenshot 5"
-                onclick="openLightbox(4, 'ecom')"
-              />
-              <img
-                src="./assets/projects/ecom-6.png"
-                loading="lazy"
-                alt="E-Commerce Screenshot 6"
-                onclick="openLightbox(5, 'ecom')"
-              />
-            </div>
-
-            <div class="content">
-              <h2>project #1</h2>
-            </div>
-          </div>
-        </div>
-        <div class="box">
-          <div class="description">
-            <h3>Micro-Orders Management Platform</h3>
-            <br />
-            <h3>
-              Technologies -
-              <span>
-                MERN Stack, Tailwind CSS, shadcn/ui, Zustand, TanStack Query,
-                Framer Motion, WebSockets
-              </span>
-            </h3>
-            <br />
-
-            <h3>
-              description -
-              <span>
-                Developed a real-time stock market
-                <span style="color: lightgreen"
-                  >Micro-Orders Management Platform.</span
-                >
-                <br />
-
-                Users can place orders for the next trading day, while backend
-                workflows automatically process and enrich order data using
-                daily BSE contract price files.
-                <br />
-
-                Implemented live order monitoring with real-time updates, order
-                modification, cancellation functionality, protected routes, JWT
-                authentication, and scalable dashboard systems.
-              </span>
-            </h3>
-
-            <div class="content">
-              <h2>project #2</h2>
-            </div>
-          </div>
-        </div>
-        <div class="box">
-          <div class="description">
-            <h3>Real-Time Stock Market Dashboard</h3>
-            <br />
-
-            <h3>
-              Technologies -
-              <span>
-                React.js, Node.js, Express.js, MongoDB, Tailwind CSS, Redux
-                Toolkit, Axios, WebSockets
-              </span>
-            </h3>
-            <br />
-
-            <h3>
-              description -
-              <span>
-                Developed a high-performance stock market dashboard with
-                <span style="color: lightgreen">
-                  real-time streaming market data
-                </span>
-                and interactive analytics tools.
-                <br />
-
-                Implemented advanced filtering, sorting, and live monitoring
-                systems to improve trading workflow and user experience.
-                <br />
-
-                Built scalable backend APIs and WebSocket-based real-time data
-                synchronization for efficient market data processing and
-                seamless frontend updates.
-              </span>
-            </h3>
-
-            <div class="content">
-              <h2>project #3</h2>
-            </div>
-          </div>
-        </div>
-        <div class="box">
-          <div class="description">
-            <h3>Compliance Management Dashboard</h3>
-            <br />
-
-            <h3>
-              Technologies -
-              <span>
-                React.js, Node.js, Express.js, MongoDB, Material UI, Redux
-                Toolkit, Axios
-              </span>
-            </h3>
-            <br />
-
-            <h3>
-              description -
-              <span>
-                Developed an interactive compliance management dashboard for
-                tracking, managing, and analyzing operational data through
-                responsive and user-friendly interfaces.
-                <br />
-
-                Implemented secure CRUD operations, optimized state management,
-                and scalable API integration for efficient data handling and
-                monitoring workflows.
-                <br />
-
-                Designed clean dashboard layouts with advanced tables, filtering
-                capabilities, and improved usability for operational teams.
-              </span>
-            </h3>
-
-            <div class="content">
-              <h2>project #4</h2>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- project section ends -->
-    <!-- about section starts -->
-    <section class="about" id="about">
-      <div class="box-container">
-        <div class="box">
-          <div class="image">
-            <img src="./assets/my_pic.jpeg" alt="Sandeep Singh" loading="lazy" />
-          </div>
-        </div>
-
-        <div class="box">
-          <h2 class="heading">about <span>me</span></h2>
-          <p>
-            As a developer, I strive to create visually stunning and
-            user-friendly interfaces that provide an intuitive user experience.
-            I believe that good design is not just about aesthetics, but also
-            about usability and accessibility. I am always up-to-date with the
-            latest trends and best practices in frontend development and I am
-            constantly learning and improving my skills.
-          </p>
-          <p>
-            When I'm not coding, you can find me exploring new coffee shops,
-            reading tech blogs, or catching up on the latest design trends. If
-            you're looking for a frontend developer who's passionate about their
-            craft and committed to delivering high-quality results, feel free to
-            get in touch!
-          </p>
-          <a href="#contact" class="btn">hire me</a>
+        <nav class="nav" id="nav" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
           <a
             href="./assets/Sandeep_Singh_Resume.pdf"
             target="_blank"
-            class="btn"
-            >download cv</a
+            rel="noopener"
+            class="btn btn--sm btn--outline nav__cta"
+            >Resume</a
           >
-        </div>
+        </nav>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          <span></span><span></span><span></span>
+        </button>
       </div>
-    </section>
-    <!-- about section ends -->
-    <!-- contact section starts -->
-    <section class="contact" id="contact">
-      <h2 class="heading">get <span>in touch</span></h2>
-      <div class="col-container">
-        <div class="col">
-          <h2>send a message</h2>
-          <form
-            action="https://formsubmit.co/singhsandeep.ss78@gmail.com"
-            method="POST"
-          >
-            <div class="input-group">
-              <label for="name">Your Name</label>
-              <input
-                type="text"
-                id="name"
-                name="name"
-                placeholder="your name"
-                required
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero" id="home">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="container hero__inner">
+          <div class="hero__content reveal">
+            <p class="eyebrow">
+              <span class="dot" aria-hidden="true"></span>
+              Frontend Developer · New Delhi, India
+            </p>
+            <h1 class="hero__title">
+              Hi, I'm Sandeep Singh.<br />
+              <span class="muted">I build fast, real-time</span>
+              <span class="accent">web applications.</span>
+            </h1>
+            <p class="hero__lead">
+              Frontend-focused MERN developer crafting responsive interfaces,
+              trading dashboards and real-time systems with React, Next.js and
+              a modern frontend toolkit.
+            </p>
+            <div class="hero__actions">
+              <a href="#projects" class="btn"
+                >View my work
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg
+              ></a>
+              <a
+                href="./assets/Sandeep_Singh_Resume.pdf"
+                target="_blank"
+                rel="noopener"
+                class="btn btn--ghost"
+                ><svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>
+                Download CV</a
+              >
+            </div>
+            <ul class="socials" aria-label="Social links">
+              <li><a href="https://github.com/sandeep8172" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon"><use href="#i-github" /></svg></a></li>
+              <li><a href="https://www.linkedin.com/in/sandeepsingh8172/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon"><use href="#i-linkedin" /></svg></a></li>
+              <li><a href="https://twitter.com/sandeep8172" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg class="icon"><use href="#i-x" /></svg></a></li>
+              <li><a href="mailto:singh008172@gmail.com" aria-label="Email"><svg class="icon"><use href="#i-mail" /></svg></a></li>
+            </ul>
+          </div>
+
+          <div class="hero__visual reveal">
+            <div class="portrait">
+              <img
+                src="./assets/my_pic.jpeg"
+                alt="Portrait of Sandeep Singh"
+                width="420"
+                height="520"
               />
+              <div class="portrait__badge">
+                <span class="portrait__label">Currently</span>
+                <strong>Frontend React Developer</strong>
+                <span>Pace Stock Broking Services</span>
+              </div>
             </div>
-            <div class="input-group">
-              <label for="email">Your Email</label>
-              <input
-                type="email"
-                id="email"
-                name="email"
-                placeholder="your email"
-                required
-              />
-            </div>
-            <div class="input-group">
-              <label for="phone">Your Phone</label>
-              <input
-                type="text"
-                id="phone"
-                name="phone"
-                placeholder="your phone"
-              />
-            </div>
-            <div class="input-group">
-              <label for="comment">Your Message</label>
-              <textarea
-                name="comment"
-                id="comment"
-                placeholder="write a message"
-                cols="30"
-                rows="10"
-              ></textarea>
-            </div>
-            <button type="submit" class="btn">send message</button>
-          </form>
+          </div>
         </div>
 
-        <div class="col">
-          <h2>my contact details</h2>
-          <p>email</p>
-          <span>singh008172@gmail.com</span>
-          <br />
-          <br />
-          <p>phone</p>
-          <span>+91 8172986575</span>
-          <br />
-          <br />
-          <p>address</p>
-          <span>
-            sarita vihar <br />
-            new delhi
-          </span>
+        <div class="container">
+          <dl class="stats reveal">
+            <div class="stat">
+              <dt>Years of experience</dt>
+              <dd>4+</dd>
+            </div>
+            <div class="stat">
+              <dt>Featured projects</dt>
+              <dd>4</dd>
+            </div>
+            <div class="stat">
+              <dt>Core stack</dt>
+              <dd>MERN</dd>
+            </div>
+            <div class="stat">
+              <dt>Speciality</dt>
+              <dd>Real-time UI</dd>
+            </div>
+          </dl>
         </div>
+      </section>
+
+      <!-- About -->
+      <section class="section" id="about">
+        <div class="container about">
+          <div class="section-head reveal">
+            <p class="eyebrow">About</p>
+            <h2 class="section-title">
+              Design-minded engineer who cares about the details.
+            </h2>
+          </div>
+          <div class="about__body reveal">
+            <p>
+              Frontend-focused MERN developer passionate about building modern,
+              scalable, and high-performance web applications. Experienced in
+              React.js, Tailwind CSS, Zustand, TanStack Query, and modern
+              frontend ecosystems, with a strong focus on responsive UI design,
+              real-time systems, and seamless user experiences.
+            </p>
+            <p>
+              I believe good design is not just about aesthetics, but also about
+              usability and accessibility. I stay up to date with the latest
+              practices in frontend development and I'm constantly learning and
+              improving my craft.
+            </p>
+            <p>
+              When I'm not coding, you can find me exploring new coffee shops,
+              reading tech blogs, or catching up on the latest design trends.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="section section--alt" id="skills">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Skills</p>
+            <h2 class="section-title">Tools and technologies I work with.</h2>
+          </div>
+
+          <div class="skills">
+            <article class="skill-card reveal">
+              <div class="skill-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-code" /></svg></div>
+              <h3>Frontend</h3>
+              <ul class="tags">
+                <li>JavaScript</li><li>React.js</li><li>Next.js</li><li>HTML</li><li>CSS</li><li>Tailwind CSS</li><li>shadcn/ui</li><li>Material UI</li><li>Framer Motion</li>
+              </ul>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-layers" /></svg></div>
+              <h3>State &amp; Data</h3>
+              <ul class="tags">
+                <li>Redux Toolkit</li><li>Zustand</li><li>TanStack Query</li><li>Axios</li><li>REST APIs</li>
+              </ul>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-server" /></svg></div>
+              <h3>Backend &amp; Real-time</h3>
+              <ul class="tags">
+                <li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>WebSockets</li><li>JWT Auth</li>
+              </ul>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-tool" /></svg></div>
+              <h3>Workflow</h3>
+              <ul class="tags">
+                <li>Git</li><li>GitHub</li><li>VS Code</li><li>Responsive Design</li><li>Dashboards</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section class="section" id="experience">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Experience</p>
+            <h2 class="section-title">Where I've worked and studied.</h2>
+          </div>
+
+          <div class="resume">
+            <div class="resume__col">
+              <h3 class="resume__label">Work</h3>
+              <ol class="timeline">
+                <li class="timeline__item reveal">
+                  <span class="timeline__date">Apr 2023 — Present</span>
+                  <h4>Frontend React Developer</h4>
+                  <p class="timeline__org">Pace Stock Broking Services Pvt. Ltd.</p>
+                  <p>
+                    Building real-time trading platforms and internal dashboards
+                    — live order monitoring, market data streaming and
+                    compliance tooling.
+                  </p>
+                  <ul class="tags tags--sm">
+                    <li>React.js</li><li>Next.js</li><li>Node.js</li><li>MongoDB</li><li>Zustand</li><li>TanStack Query</li><li>WebSockets</li><li>JWT</li>
+                  </ul>
+                </li>
+                <li class="timeline__item reveal">
+                  <span class="timeline__date">Aug 2022 — Apr 2023</span>
+                  <h4>Frontend Developer Intern</h4>
+                  <p class="timeline__org">Digikull</p>
+                  <p>
+                    Built responsive interfaces and component libraries while
+                    learning production React workflows.
+                  </p>
+                  <ul class="tags tags--sm">
+                    <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React.js</li><li>Redux</li><li>Tailwind CSS</li><li>GitHub</li>
+                  </ul>
+                </li>
+              </ol>
+            </div>
+
+            <div class="resume__col">
+              <h3 class="resume__label">Education</h3>
+              <ol class="timeline">
+                <li class="timeline__item reveal">
+                  <span class="timeline__date">Expected 2027</span>
+                  <h4>Master of Computer Applications</h4>
+                  <p class="timeline__org">Sikkim Manipal University</p>
+                </li>
+                <li class="timeline__item reveal">
+                  <span class="timeline__date">2015 — 2018</span>
+                  <h4>Bachelor of Science</h4>
+                  <p class="timeline__org">Rohilkhand University, Bareilly</p>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section class="section section--alt" id="projects">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Projects</p>
+            <h2 class="section-title">Selected work.</h2>
+          </div>
+
+          <!-- Featured project -->
+          <article class="project project--featured reveal">
+            <div class="project__info">
+              <span class="project__num">01 — Featured</span>
+              <h3 class="project__title">E-Commerce Shopping Platform</h3>
+              <p class="project__summary">
+                A modern e-commerce platform with separate
+                <strong>Admin and User interfaces</strong>.
+              </p>
+              <ul class="project__points">
+                <li>
+                  Admin dashboard with revenue analytics, authentication
+                  controls, report downloads, product management and chart
+                  visualizations.
+                </li>
+                <li>
+                  Storefront with responsive product cards, category filtering,
+                  search and discount coupon support.
+                </li>
+                <li>
+                  Delivery and pickup workflows with smooth Framer Motion
+                  animations.
+                </li>
+              </ul>
+              <ul class="tags tags--sm">
+                <li>React</li><li>Tailwind CSS</li><li>shadcn/ui</li><li>Zustand</li><li>TanStack Query</li><li>Framer Motion</li>
+              </ul>
+            </div>
+
+            <div class="project__media">
+              <button
+                class="gallery__main"
+                data-gallery="ecom"
+                data-index="0"
+                aria-label="Open screenshot 1 of 6"
+              >
+                <img
+                  src="./assets/projects/ecom-1.png"
+                  alt="E-Commerce platform screenshot 1"
+                  loading="lazy"
+                />
+                <span class="gallery__hint">
+                  <svg class="icon" aria-hidden="true"><use href="#i-expand" /></svg>
+                  View screenshots
+                </span>
+              </button>
+              <div class="gallery__thumbs">
+                <button data-gallery="ecom" data-index="1" aria-label="Open screenshot 2 of 6"><img src="./assets/projects/ecom-2.png" alt="E-Commerce platform screenshot 2" loading="lazy" /></button>
+                <button data-gallery="ecom" data-index="2" aria-label="Open screenshot 3 of 6"><img src="./assets/projects/ecom-3.png" alt="E-Commerce platform screenshot 3" loading="lazy" /></button>
+                <button data-gallery="ecom" data-index="3" aria-label="Open screenshot 4 of 6"><img src="./assets/projects/ecom-4.png" alt="E-Commerce platform screenshot 4" loading="lazy" /></button>
+                <button data-gallery="ecom" data-index="4" aria-label="Open screenshot 5 of 6"><img src="./assets/projects/ecom-5.png" alt="E-Commerce platform screenshot 5" loading="lazy" /></button>
+                <button data-gallery="ecom" data-index="5" aria-label="Open screenshot 6 of 6"><img src="./assets/projects/ecom-6.png" alt="E-Commerce platform screenshot 6" loading="lazy" /></button>
+              </div>
+            </div>
+          </article>
+
+          <div class="projects-grid">
+            <article class="project reveal">
+              <span class="project__num">02</span>
+              <h3 class="project__title">Micro-Orders Management Platform</h3>
+              <p class="project__summary">
+                A real-time stock market platform for placing and managing
+                next-day micro-orders.
+              </p>
+              <ul class="project__points">
+                <li>
+                  Users place orders for the next trading day; backend workflows
+                  process and enrich order data using daily BSE contract price
+                  files.
+                </li>
+                <li>
+                  Live order monitoring with real-time updates, modification and
+                  cancellation.
+                </li>
+                <li>
+                  Protected routes, JWT authentication and scalable dashboard
+                  systems.
+                </li>
+              </ul>
+              <ul class="tags tags--sm">
+                <li>MERN</li><li>Tailwind CSS</li><li>shadcn/ui</li><li>Zustand</li><li>TanStack Query</li><li>Framer Motion</li><li>WebSockets</li>
+              </ul>
+            </article>
+
+            <article class="project reveal">
+              <span class="project__num">03</span>
+              <h3 class="project__title">Real-Time Stock Market Dashboard</h3>
+              <p class="project__summary">
+                A high-performance dashboard with real-time streaming market
+                data and interactive analytics tools.
+              </p>
+              <ul class="project__points">
+                <li>
+                  Advanced filtering, sorting and live monitoring to improve
+                  trading workflows.
+                </li>
+                <li>
+                  Scalable backend APIs and WebSocket-based synchronization for
+                  efficient market data processing.
+                </li>
+              </ul>
+              <ul class="tags tags--sm">
+                <li>React.js</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>Tailwind CSS</li><li>Redux Toolkit</li><li>Axios</li><li>WebSockets</li>
+              </ul>
+            </article>
+
+            <article class="project reveal">
+              <span class="project__num">04</span>
+              <h3 class="project__title">Compliance Management Dashboard</h3>
+              <p class="project__summary">
+                An interactive dashboard for tracking, managing and analyzing
+                operational data.
+              </p>
+              <ul class="project__points">
+                <li>
+                  Secure CRUD operations, optimized state management and
+                  scalable API integration.
+                </li>
+                <li>
+                  Clean layouts with advanced tables and filtering, built for
+                  operational teams.
+                </li>
+              </ul>
+              <ul class="tags tags--sm">
+                <li>React.js</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>Material UI</li><li>Redux Toolkit</li><li>Axios</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="contact">
+            <div class="contact__intro reveal">
+              <p class="eyebrow">Contact</p>
+              <h2 class="section-title">Let's build something together.</h2>
+              <p class="contact__lead">
+                Have a role, a project or just want to say hi? My inbox is
+                always open — I'll get back to you as soon as I can.
+              </p>
+
+              <ul class="contact__list">
+                <li>
+                  <span class="contact__icon"><svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg></span>
+                  <div>
+                    <span class="contact__label">Email</span>
+                    <a href="mailto:singh008172@gmail.com">singh008172@gmail.com</a>
+                  </div>
+                </li>
+                <li>
+                  <span class="contact__icon"><svg class="icon" aria-hidden="true"><use href="#i-phone" /></svg></span>
+                  <div>
+                    <span class="contact__label">Phone</span>
+                    <a href="tel:+918172986575">+91 81729 86575</a>
+                  </div>
+                </li>
+                <li>
+                  <span class="contact__icon"><svg class="icon" aria-hidden="true"><use href="#i-pin" /></svg></span>
+                  <div>
+                    <span class="contact__label">Location</span>
+                    <span>Sarita Vihar, New Delhi</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <form
+              class="form reveal"
+              action="https://formsubmit.co/singhsandeep.ss78@gmail.com"
+              method="POST"
+            >
+              <div class="form__row">
+                <div class="field">
+                  <label for="name">Name</label>
+                  <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required />
+                </div>
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+                </div>
+              </div>
+              <div class="field">
+                <label for="phone">Phone <span class="optional">(optional)</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="+91" autocomplete="tel" />
+              </div>
+              <div class="field">
+                <label for="comment">Message</label>
+                <textarea name="comment" id="comment" rows="6" placeholder="Tell me a little about what you have in mind…"></textarea>
+              </div>
+              <button type="submit" class="btn btn--block">
+                Send message
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>© <span id="year">2026</span> Sandeep Singh. Designed &amp; developed by me.</p>
+        <ul class="socials socials--sm" aria-label="Social links">
+          <li><a href="https://github.com/sandeep8172" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon"><use href="#i-github" /></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/sandeepsingh8172/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon"><use href="#i-linkedin" /></svg></a></li>
+          <li><a href="https://twitter.com/sandeep8172" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg class="icon"><use href="#i-x" /></svg></a></li>
+          <li><a href="mailto:singh008172@gmail.com" aria-label="Email"><svg class="icon"><use href="#i-mail" /></svg></a></li>
+        </ul>
       </div>
-    </section>
-    <!-- contact section ends -->
-    <!-- footer section starts -->
-    <section class="footer" id="footer">
-      <div class="socials">
-        <a
-          href="https://github.com/sandeep8172"
-          target="_blank"
-          aria-label="GitHub"
-          ><ion-icon name="logo-github"></ion-icon
-        ></a>
-        <a
-          href="https://www.linkedin.com/in/sandeepsingh8172/"
-          target="_blank"
-          aria-label="LinkedIn"
-          ><ion-icon name="logo-linkedin"></ion-icon
-        ></a>
-        <a
-          href="https://twitter.com/sandeep8172"
-          target="_blank"
-          aria-label="Twitter"
-          ><ion-icon name="logo-twitter"></ion-icon
-        ></a>
-        <a
-          href="mailto:singh008172@gmail.com"
-          target="_blank"
-          aria-label="Email"
-          ><ion-icon name="mail-outline"></ion-icon
-        ></a>
-        <p>Designed And Developed By Sandeep Singh</p>
-      </div>
-    </section>
-    <!-- footer section ends -->
-    <!-- lightbox modal -->
-    <div class="lightbox-overlay" id="lightbox" onclick="closeLightbox(event)">
-      <button
-        class="lightbox-close"
-        onclick="closeLightbox(event)"
-        aria-label="Close"
-      >
-        &times;
-      </button>
-      <button
-        class="lightbox-nav lightbox-prev"
-        onclick="navigateLightbox(-1, event)"
-      >
-        &#10094;
-      </button>
-      <img
-        class="lightbox-img"
-        id="lightbox-img"
-        src=""
-        alt="Project screenshot"
-      />
-      <button
-        class="lightbox-nav lightbox-next"
-        onclick="navigateLightbox(1, event)"
-      >
-        &#10095;
-      </button>
-      <p class="lightbox-counter" id="lightbox-counter"></p>
+    </footer>
+
+    <!-- Lightbox -->
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Project screenshots"
+      hidden
+    >
+      <button class="lightbox__close" data-action="close" aria-label="Close">&times;</button>
+      <button class="lightbox__nav lightbox__prev" data-action="prev" aria-label="Previous screenshot">&#10094;</button>
+      <figure class="lightbox__figure">
+        <img class="lightbox__img" id="lightbox-img" src="" alt="Project screenshot" />
+        <figcaption class="lightbox__counter" id="lightbox-counter"></figcaption>
+      </figure>
+      <button class="lightbox__nav lightbox__next" data-action="next" aria-label="Next screenshot">&#10095;</button>
     </div>
-    <!-- ion icons import -->
-    <script
-      type="module"
-      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
-    ></script>
-    <script
-      nomodule
-      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
-    ></script>
-    <!-- local js file -->
+
     <script src="./script.js" defer></script>
   </body>
 </html>

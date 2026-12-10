@@ -1,66 +1,86 @@
-// Header active state on scroll
-const header = document.querySelector('.header');
-const navbar = document.querySelector('.navbar');
-const menuButton = document.querySelector('.menu');
-const navLinks = document.querySelectorAll('.navbar a');
-const sections = document.querySelectorAll('section');
+document.documentElement.classList.add('js');
 
-const handleScroll = () => {
-    // Header background toggle
-    if (window.scrollY > 50) {
-        header.classList.add('active');
-    } else {
-        header.classList.remove('active');
-    }
+const header = document.getElementById('header');
+const nav = document.getElementById('nav');
+const menuToggle = document.getElementById('menu-toggle');
+const navLinks = nav.querySelectorAll('a[href^="#"]');
 
-    // Active link highlighting
-    let current = '';
-    sections.forEach((section) => {
-        const sectionTop = section.offsetTop;
-        const sectionHeight = section.clientHeight;
-        if (window.scrollY >= sectionTop - 150) {
-            current = section.getAttribute('id');
-        }
-    });
+// ========== Header background on scroll ==========
+const onScroll = () => {
+    header.classList.toggle('is-scrolled', window.scrollY > 24);
+};
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
 
-    navLinks.forEach((link) => {
-        link.classList.remove('active');
-        const href = link.getAttribute('href');
-        if (href && href !== '#' && current && href.includes(current)) {
-            link.classList.add('active');
-        } else if (href === '#' && !current) {
-            link.classList.add('active');
-        }
-    });
-
-    // Close mobile menu on scroll if open
-    if (navbar.classList.contains('show')) {
-        navbar.classList.remove('show');
-    }
+// ========== Mobile menu ==========
+const setMenu = (open) => {
+    nav.classList.toggle('is-open', open);
+    header.classList.toggle('menu-open', open);
+    menuToggle.setAttribute('aria-expanded', String(open));
+    menuToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    document.body.classList.toggle('no-scroll', open);
 };
 
-// Mobile menu toggle
-menuButton.addEventListener('click', () => {
-    navbar.classList.toggle('show');
+menuToggle.addEventListener('click', () => {
+    setMenu(!nav.classList.contains('is-open'));
 });
 
-// Close mobile menu when a link is clicked
-navLinks.forEach(link => {
-    link.addEventListener('click', () => {
-        navbar.classList.remove('show');
-    });
+nav.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => setMenu(false));
 });
 
-// Initialize listeners
-window.addEventListener('scroll', handleScroll);
-window.addEventListener('load', handleScroll);
 window.addEventListener('resize', () => {
-    if (window.innerWidth > 768) {
-        navbar.classList.remove('show');
-    }
+    if (window.innerWidth > 900 && nav.classList.contains('is-open')) setMenu(false);
 });
 
-// ========== Lightbox Gallery ==========
+// ========== Active nav link ==========
+const sectionIds = Array.from(navLinks).map((a) => a.getAttribute('href').slice(1));
+const trackedSections = sectionIds
+    .map((id) => document.getElementById(id))
+    .filter(Boolean);
+
+if ('IntersectionObserver' in window) {
+    const sectionObserver = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (!entry.isIntersecting) return;
+                navLinks.forEach((link) => {
+                    link.classList.toggle(
+                        'is-active',
+                        link.getAttribute('href') === `#${entry.target.id}`
+                    );
+                });
+            });
+        },
+        { rootMargin: '-45% 0px -50% 0px' }
+    );
+    trackedSections.forEach((section) => sectionObserver.observe(section));
+
+    // ========== Reveal on scroll ==========
+    const revealObserver = new IntersectionObserver(
+        (entries, observer) => {
+            entries.forEach((entry) => {
+                if (!entry.isIntersecting) return;
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+            });
+        },
+        { rootMargin: '0px 0px -8% 0px', threshold: 0.08 }
+    );
+    document.querySelectorAll('.reveal').forEach((el, i) => {
+        // Small stagger for siblings in the same row
+        el.style.transitionDelay = `${(i % 4) * 60}ms`;
+        revealObserver.observe(el);
+    });
+} else {
+    document.querySelectorAll('.reveal').forEach((el) => el.classList.add('is-visible'));
+}
+
+// ========== Footer year ==========
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+// ========== Lightbox gallery ==========
 const galleryImages = {
     ecom: [
         './assets/projects/ecom-1.png',
@@ -72,58 +92,60 @@ const galleryImages = {
     ],
 };
 
-let currentIndex = 0;
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightbox-img');
+const lightboxCounter = document.getElementById('lightbox-counter');
 let currentGallery = '';
+let currentIndex = 0;
+let lastFocused = null;
 
-function openLightbox(index, gallery) {
-    currentIndex = index;
-    currentGallery = gallery;
-    const images = galleryImages[gallery];
-    if (!images) return;
-
-    const lightbox = document.getElementById('lightbox');
-    const lightboxImg = document.getElementById('lightbox-img');
-    const counter = document.getElementById('lightbox-counter');
-
-    lightboxImg.src = images[index];
-    counter.textContent = `${index + 1} / ${images.length}`;
-    lightbox.classList.add('active');
-    document.body.style.overflow = 'hidden';
-}
-
-function closeLightbox(e) {
-    if (e) e.stopPropagation();
-    const lightbox = document.getElementById('lightbox');
-    // Only close if clicking overlay background or close button
-    if (e && e.target !== lightbox && !e.target.classList.contains('lightbox-close')) return;
-    lightbox.classList.remove('active');
-    document.body.style.overflow = '';
-}
-
-function navigateLightbox(direction, e) {
-    if (e) e.stopPropagation();
+const renderLightbox = () => {
     const images = galleryImages[currentGallery];
-    if (!images) return;
-
-    currentIndex = (currentIndex + direction + images.length) % images.length;
-    const lightboxImg = document.getElementById('lightbox-img');
-    const counter = document.getElementById('lightbox-counter');
-
     lightboxImg.src = images[currentIndex];
-    counter.textContent = `${currentIndex + 1} / ${images.length}`;
-}
+    lightboxImg.alt = `Project screenshot ${currentIndex + 1} of ${images.length}`;
+    lightboxCounter.textContent = `${currentIndex + 1} / ${images.length}`;
+};
 
-// Keyboard navigation
+const openLightbox = (gallery, index) => {
+    if (!galleryImages[gallery]) return;
+    currentGallery = gallery;
+    currentIndex = index;
+    lastFocused = document.activeElement;
+    renderLightbox();
+    lightbox.hidden = false;
+    document.body.classList.add('no-scroll');
+    lightbox.querySelector('.lightbox__close').focus();
+};
+
+const closeLightbox = () => {
+    lightbox.hidden = true;
+    document.body.classList.remove('no-scroll');
+    if (lastFocused) lastFocused.focus();
+};
+
+const stepLightbox = (direction) => {
+    const images = galleryImages[currentGallery];
+    currentIndex = (currentIndex + direction + images.length) % images.length;
+    renderLightbox();
+};
+
+document.querySelectorAll('[data-gallery]').forEach((trigger) => {
+    trigger.addEventListener('click', () => {
+        openLightbox(trigger.dataset.gallery, Number(trigger.dataset.index));
+    });
+});
+
+lightbox.addEventListener('click', (e) => {
+    const action = e.target.closest('[data-action]')?.dataset.action;
+    if (action === 'close' || e.target === lightbox) closeLightbox();
+    else if (action === 'prev') stepLightbox(-1);
+    else if (action === 'next') stepLightbox(1);
+});
+
 document.addEventListener('keydown', (e) => {
-    const lightbox = document.getElementById('lightbox');
-    if (!lightbox.classList.contains('active')) return;
-
-    if (e.key === 'Escape') {
-        lightbox.classList.remove('active');
-        document.body.style.overflow = '';
-    } else if (e.key === 'ArrowLeft') {
-        navigateLightbox(-1);
-    } else if (e.key === 'ArrowRight') {
-        navigateLightbox(1);
-    }
+    if (e.key === 'Escape' && nav.classList.contains('is-open')) setMenu(false);
+    if (lightbox.hidden) return;
+    if (e.key === 'Escape') closeLightbox();
+    else if (e.key === 'ArrowLeft') stepLightbox(-1);
+    else if (e.key === 'ArrowRight') stepLightbox(1);
 });
