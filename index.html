@@ -17,26 +17,56 @@
       name="description"
       content="Portfolio of Sandeep Singh, a Frontend-focused MERN developer specializing in React.js, Tailwind CSS, and real-time systems."
     />
+    <meta name="author" content="Sandeep Singh" />
+    <link rel="canonical" href="https://www.thesandeepsingh.com/" />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.thesandeepsingh.com/" />
+    <meta property="og:site_name" content="Sandeep Singh" />
     <meta property="og:title" content="Sandeep Singh | Frontend Developer" />
     <meta
       property="og:description"
       content="Frontend-focused MERN developer passionate about building modern, scalable web applications."
     />
-    <meta property="og:image" content="./assets/cover_pic.jpg" />
+    <meta
+      property="og:image"
+      content="https://www.thesandeepsingh.com/assets/cover_pic.jpg"
+    />
+    <meta property="og:image:alt" content="Sandeep Singh | Frontend Developer" />
 
     <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@sandeep8172" />
     <meta
-      property="twitter:title"
+      name="twitter:title"
       content="Sandeep Singh | Frontend Developer"
     />
     <meta
-      property="twitter:description"
+      name="twitter:description"
       content="Frontend-focused MERN developer passionate about building modern, scalable web applications."
     />
+    <meta
+      name="twitter:image"
+      content="https://www.thesandeepsingh.com/assets/cover_pic.jpg"
+    />
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Sandeep Singh",
+        "jobTitle": "Frontend Developer",
+        "url": "https://www.thesandeepsingh.com/",
+        "image": "https://www.thesandeepsingh.com/assets/my_pic.jpeg",
+        "sameAs": [
+          "https://github.com/sandeep8172",
+          "https://www.linkedin.com/in/sandeepsingh8172/",
+          "https://twitter.com/sandeep8172"
+        ]
+      }
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -190,31 +220,37 @@
             <div class="project-gallery">
               <img
                 src="./assets/projects/ecom-1.png"
+                loading="lazy"
                 alt="E-Commerce Screenshot 1"
                 onclick="openLightbox(0, 'ecom')"
               />
               <img
                 src="./assets/projects/ecom-2.png"
+                loading="lazy"
                 alt="E-Commerce Screenshot 2"
                 onclick="openLightbox(1, 'ecom')"
               />
               <img
                 src="./assets/projects/ecom-3.png"
+                loading="lazy"
                 alt="E-Commerce Screenshot 3"
                 onclick="openLightbox(2, 'ecom')"
               />
               <img
                 src="./assets/projects/ecom-4.png"
+                loading="lazy"
                 alt="E-Commerce Screenshot 4"
                 onclick="openLightbox(3, 'ecom')"
               />
               <img
                 src="./assets/projects/ecom-5.png"
+                loading="lazy"
                 alt="E-Commerce Screenshot 5"
                 onclick="openLightbox(4, 'ecom')"
               />
               <img
                 src="./assets/projects/ecom-6.png"
+                loading="lazy"
                 alt="E-Commerce Screenshot 6"
                 onclick="openLightbox(5, 'ecom')"
               />
@@ -347,7 +383,7 @@
       <div class="box-container">
         <div class="box">
           <div class="image">
-            <img src="./assets/my_pic.jpeg" alt="picture" />
+            <img src="./assets/my_pic.jpeg" alt="Sandeep Singh" loading="lazy" />
           </div>
         </div>
 
